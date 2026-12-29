@@ -1,0 +1,6 @@
+{
+  "name": "HelpBridge AI",
+  "description": "Understand Needs, Connect People, Create Hope. An intelligent multilingual AI platform connecting people in need with verified social assistance services and nearby NGOs.",
+  "requestFramePermissions": ["microphone", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
